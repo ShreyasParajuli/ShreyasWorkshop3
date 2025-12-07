@@ -1,0 +1,197 @@
+/* ------------------------
+   GLOBAL RESET + THEME
+-------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a1d, #000000 70%);
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Glassmorphic Panels */
+.panel {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.15);
+}
+
+/* App Shell Container */
+.app-shell {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* ------------------------
+   HEADER / TOPBAR
+-------------------------*/
+.topbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 0;
+  margin-bottom: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  font-size: 2rem;
+}
+
+.topbar h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* Search bar */
+.search-wrap {
+  width: 100%;
+  margin-top: 12px;
+}
+
+#search-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+#search-input:focus {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ------------------------
+   MAIN LAYOUT
+-------------------------*/
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ------------------------
+   ADD MOVIE PANEL
+-------------------------*/
+.add-panel h3 {
+  margin-bottom: 10px;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.14);
+  color: white;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #07f7ff, #007bff);
+  color: black;
+  font-weight: 600;
+  box-shadow: 0 0 15px rgba(0, 200, 255, 0.4);
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.7);
+}
+
+/* ------------------------
+   MOVIE LIST PANEL
+-------------------------*/
+.movie-panel h2 {
+  margin-bottom: 15px;
+}
+
+.movie-grid {
+  display: grid;
+  gap: 15px;
+}
+
+/* Individual Movie Card */
+.movie-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(0, 255, 150, 0.4);
+}
+
+.movie-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.movie-genre,
+.movie-year {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ------------------------
+   FOOTER
+-------------------------*/
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 15px 0;
+  opacity: 0.7;
+}
+
+/* ------------------------
+   DESKTOP LAYOUT (≥ 768px)
+-------------------------*/
+@media (min-width: 768px) {
+  .content {
+    flex-direction: row;
+  }
+
+  .add-panel {
+    width: 28%;
+  }
+
+  .movie-panel {
+    width: 72%;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  }
+}
